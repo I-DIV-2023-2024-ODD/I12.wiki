@@ -3,12 +3,12 @@
 ***
 
 ___
-|**Sn no** |**Name** | **Branch** | **Hobbies** | **Address**|
+|**Sn no** |**Name** | **Branch** | **Address**|
 |----------|---------|------------|-------------|------------|
-|**1.** | Bhagyashree Rotti| Electrical and Electronics Engineering | <ul><li></li><li></li><li>| Kolarkoppa |
+|**1.** | Bhagyashree Rotti| Electrical and Electronics Engineering | Kolarkoppa |
 ||||||
-|**2.** |Shubham|AI  |<ul><li></li><li></li><li>|Kolhapur| 
+|**2.** |Shubham|AI  Kolhapur| 
 ||||||
-|**3.** |Saipnmuluk patel |BM |<ul><li></li><li></li><li> | Bijapur|
+|**3.** |Saipnmuluk patel |BM  | Bijapur|
 ||||||
-|**4.**|| Computer Science|<ul><li></li><li></li><li>| Belagavi|
+|**4.**|| Computer Science| Belagavi|
