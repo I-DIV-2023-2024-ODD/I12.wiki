@@ -7,10 +7,6 @@ ___
 |------|------|--------|---------|---------|------|
 |**1.** | Bhagyashree Rotti| Electrical and Electronics Engineering | <ul><li></li><li></li><li>| Kolarkoppa ||
 
-
-
-
-|------|------|--------|---------|---------|------|
 |**2.** ||  |  || |
 
 
