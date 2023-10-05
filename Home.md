@@ -7,8 +7,8 @@ ___
 |----------|---------|------------|------------|
 |**1.** | Bhagyashree Rotti| Electrical and Electronics Engineering | Kolarkoppa |
 ||||||
-|**2.** |Shubham|AI  Kolhapur| 
+|**2.** |Shubham|Artificial Intelligence Engineering | Kolhapur| 
 ||||||
-|**3.** |Saipnmuluk patel |BM  | Bijapur|
+|**3.** |Saipnmuluk patel |Biomedical Engineering | Bijapur|
 ||||||
-|**4.**|| Computer Science| Belagavi|
+|**4.**|Sindhu| Computer Science| Belagavi|
