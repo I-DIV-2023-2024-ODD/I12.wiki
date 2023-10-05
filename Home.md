@@ -7,8 +7,8 @@ ___
 |------|------|--------|---------|---------|------|
 |**1.** | Bhagyashree Rotti| Electrical and Electronics Engineering | <ul><li></li><li></li><li>| Kolarkoppa ||
 |------|------|--------|---------|---------|------|
-|**2.** |Shubham|AI  |  |Kolhapur| |
+|**2.** |Shubham|AI  |<ul><li></li><li></li><li>|Kolhapur| |
 |------|------|--------|---------|---------|------|
-|**3.** |Saipnmuluk patel |BM | | Bijapur||
+|**3.** |Saipnmuluk patel |BM |<ul><li></li><li></li><li> | Bijapur||
 |------|------|--------|---------|---------|------|
-|**4.**|| Computer Science|| Belagavi||
+|**4.**|| Computer Science|<ul><li></li><li></li><li>| Belagavi||
