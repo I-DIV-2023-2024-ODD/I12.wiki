@@ -4,7 +4,7 @@
 
 ___
 |**Sn no** |**Name** | **Branch** | **Address**|
-|----------|---------|------------|-------------|------------|
+|----------|---------|------------|------------|
 |**1.** | Bhagyashree Rotti| Electrical and Electronics Engineering | Kolarkoppa |
 ||||||
 |**2.** |Shubham|AI  Kolhapur| 
