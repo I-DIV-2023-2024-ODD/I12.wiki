@@ -9,6 +9,6 @@ ___
 ||||||
 |**2.** |Shubham|Artificial Intelligence Engineering | Kolhapur| 
 ||||||
-|**3.** |Saipnmuluk patel |Biomedical Engineering | Bijapur|
+|**3.** |Saipanmuluk patel |Biomedical Engineering | Bijapur|
 ||||||
 |**4.**|Sindhu| Computer Science| Belagavi|
