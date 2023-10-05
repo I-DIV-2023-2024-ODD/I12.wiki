@@ -7,7 +7,7 @@ ___
 |----------|---------|------------|------------|
 |**1.** | Bhagyashree Rotti| Electrical and Electronics Engineering | Kolarkoppa |
 ||||||
-|**2.** |Shubham Shirgaonkar|Artificial Intelligence Engineering | Kolhapur| 
+|**2.** |Shubham|Artificial Intelligence Engineering | Kolhapur| 
 ||||||
 |**3.** |Saipanmuluk patel |Biomedical Engineering | Bijapur|
 ||||||
