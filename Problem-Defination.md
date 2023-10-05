@@ -14,10 +14,10 @@
 |07| Whether you want machine to cuts a some vegetable or all vegetables?| some vegetables .| Objective|
 |08| What should be the weight of the machine?. | 4 kg.| Constraints |
 |09| What should be the mode of operation? | Deform by an angle. | Function |
-|11| Do you want the machine to play any music while its cutting vegetables? | Not necessary | Function |
-|12| What should be the budget for the machine? | Rs.3000 | Constraints |
-|13| How much time is required to complete the project? | 4 weeks | Constraint|
-|15| Machine should be user friendly? | Yes | Objective |
+|10| Do you want the machine to play any music while its cutting vegetables? | Not necessary | Function |
+|11| What should be the budget for the machine? | Rs.3000 | Constraints |
+|12| How much time is required to complete the project? | 4 weeks | Constraint|
+|13| Machine should be user friendly? | Yes | Objective |
 
 
 
