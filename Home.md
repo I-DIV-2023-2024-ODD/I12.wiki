@@ -11,4 +11,4 @@ ___
 ||||||
 |**3.** |Saipanmuluk patel |Biomedical Engineering | Bijapur|
 ||||||
-|**4.**|Sindhu| Artificialintelligence| Belagavi|
+|**4.**|Sindhu| Artificialintelligence| mahalingpur|
