@@ -5,7 +5,7 @@
 ___
 |**Sn no** |**Name** | **Branch** | **Address**|
 |----------|---------|------------|------------|
-|**1.** | Bhagyashree Rotti| Electrical and Electronics Engineering | Kolarkoppa |
+|**1.** | Bhagyashree Rotti| Electrical and Electronics Engineering | Hirebagewadi |
 ||||||
 |**2.** |Shubham|Artificial Intelligence Engineering | Kolhapur| 
 ||||||
