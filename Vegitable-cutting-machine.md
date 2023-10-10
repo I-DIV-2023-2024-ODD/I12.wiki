@@ -13,10 +13,7 @@ table
 |9|  |The speed cutting vegetable of machine can adjustable|
 |10| |The structure of machine should be easy and understandable,so anyone can interface,operate and control the machine|
 
-##  2.2 Function Tree
-    |image|
-|------------|
-  
-(https://github.com/I-DIV-2023-2024-ODD/I12/assets/146080144/71a0632d-2f0b-4d88-a56c-50adcb0e5464)
+#  2.2 Function Tree
+# ![Function Tree](https://github.com/I-DIV-2023-2024-ODD/I12/assets/146080144/e9a13e73-b624-4519-83b5-eac3b2f47ec0)
 
 
