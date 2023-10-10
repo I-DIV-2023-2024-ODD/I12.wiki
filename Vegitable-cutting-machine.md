@@ -1,4 +1,4 @@
-# Activity:-1
+# Functions of vegetable cutting machine
 |Team I12|Functions from user perspective|Functions from designer perspective|
 |--------|-------------------------------|-----------------------------------|
 |1|Cutting vegetable|Narrow feeder is attached to a notarized blad|
