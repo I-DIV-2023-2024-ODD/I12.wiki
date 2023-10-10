@@ -14,7 +14,9 @@ table
 |10| |The structure of machine should be easy and understandable,so anyone can interface,operate and control the machine|
 
 ##  2.2 Function Tree
+    |image|
 |------------|
-  [image](https://github.com/I-DIV-2023-2024-ODD/I12/assets/146080144/71a0632d-2f0b-4d88-a56c-50adcb0e5464)
+  
+(https://github.com/I-DIV-2023-2024-ODD/I12/assets/146080144/71a0632d-2f0b-4d88-a56c-50adcb0e5464)
 
 
