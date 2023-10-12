@@ -15,15 +15,5 @@ table
 
 #  2.2 FUNCTIONS TREE
 # ![Function Tree](https://github.com/I-DIV-2023-2024-ODD/I12/assets/146080144/e9a13e73-b624-4519-83b5-eac3b2f47ec0)
- 
-# 2.3 ALTERNATIVE DESINES
   
-  |DESIGN OBJECTIVE | WEGHTS | DESIGN 1 |DESIGN 2| DESIGN 3| DESIGN 4|
-  |-----------------|--------|----------|---------|---------|----------|
-  |    SAFTEY       |        |          |         |         |          |
-  | EASE OF USE     |        |          |         |         |          |
-  |USE OF STANDARD PARTS     |          |         |         |          |         |
-  |    COST         |        |          |         |         |          |
-  | SCORE(+)        |        |          |         |         |          | 
-  | SCORE(-)        |        |          |         |         |          |
-  | TOTAL           |        |          |         |         |          |
+  
