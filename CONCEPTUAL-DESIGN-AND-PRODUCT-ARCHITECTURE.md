@@ -1,4 +1,4 @@
-# 2.1 Estabilishing function
+2.1 ESTABLISHING FUNCTIONS
 table 
 |Team I12|Functions from user perspective|Functions from designer perspective|
 |--------|-------------------------------|-----------------------------------|
@@ -13,7 +13,7 @@ table
 |9|  |The speed cutting vegetable of machine can adjustable|
 |10| |The structure of machine should be easy and understandable,so anyone can interface,operate and control the machine|
 
-#  2.2 Function Tree
+#  2.2 FUNCTIONS TREE
 # ![Function Tree](https://github.com/I-DIV-2023-2024-ODD/I12/assets/146080144/e9a13e73-b624-4519-83b5-eac3b2f47ec0)
  
 # 2.3 ALTERNATIVE DESINES
