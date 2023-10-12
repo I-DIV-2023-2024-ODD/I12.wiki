@@ -1,4 +1,4 @@
-2.1 ESTABLISHING FUNCTIONS
+# 2.1 ESTABLISHING FUNCTIONS
 table 
 |Team I12|Functions from user perspective|Functions from designer perspective|
 |--------|-------------------------------|-----------------------------------|
