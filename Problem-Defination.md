@@ -62,3 +62,11 @@ Design a semiautomatic, portable and userfriendly machine, which is able to cut 
 ## Problem definition version 1.3:
 Design a semiautomatic, portable and userfriendly machine, which cuts a vegetables. Machine must not exceed the size of 45cmx45cmx15cm and size of pattern should be 20cmx20cm within a budget Rs 3000.Weight of the machine should be 4Kg.Machine should move with required speed.
 
+# BASIC SURVEY AND REQUIREMENTS
+| SL.NO | OBSERVATION FROM SURVEYS | REQUIREMENTS |
+|-------|--------------------------|--------------|
+|  1.    | weight of the machine    | it shoud be easy to carry |
+|  2.    | materials used           | material must non-toxic and light weight |
+|  3.    | cost                     | machine should be buit with minimum budget|
+|  4.    | time                     | avoid time consuming                      |
+|  5.    | machine should avoid the risk of accidents while cutting | machine should be user friendly |
