@@ -19,15 +19,16 @@ table
    LISTES OF ALL IDENTIFIED FUNCTION
 |SI NO | FUNCTIONS |
 |------|-----------|
-|      |           | 
-|      |           |  
-|      |           |
-|      |           |
-|      |           |
-|      |           |
-|      |           |
-|      |           |
-|      |           |
+|  1    | collect the vegetable          | 
+|  2    | stay still while cutting          |  
+|  3    | cut properly          |
+|  4    | must be always clean          |
+|  5    | must be less time consuming           |
+|  6    | shall not produce more noise,minimal sound is acceptable |          |
+|  7    | machine must alert when work done          |
+|  8    | also give alaram when blades not fit properly           |
+|  9    | shall be made of non toxic substance          |
+|  10   | indicate internal issues such as current fluctuations also |
 
 #2.4 SUB SYSTEM IDENTIFIED
 # ESTABLISHING MEANS MORPHOLOGICAL CHART 
@@ -44,5 +45,6 @@ table
 |       |            |        |         |        |     |    
 |       |             |        |           |      |        |
 |        |           |        |             |     |        |
+
 # 2.4 vegetable machine  diagram
    |![image](https://github.com/I-DIV-2023-2024-ODD/I12/assets/146080144/894adea3-aa6c-4032-9df4-4b6ba8d49490)|
