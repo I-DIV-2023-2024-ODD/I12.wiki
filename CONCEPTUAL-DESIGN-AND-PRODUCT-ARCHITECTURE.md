@@ -15,7 +15,7 @@ table
 
 #  2.2 FUNCTIONS TREE
 # ![Function Tree](https://github.com/I-DIV-2023-2024-ODD/I12/assets/146080144/e9a13e73-b624-4519-83b5-eac3b2f47ec0)
-#2.3 ESTABLISHING FUNCTION
+# 2.3 ESTABLISHING FUNCTION
    LISTES OF ALL IDENTIFIED FUNCTION
 |SI NO | FUNCTIONS |
 |------|-----------|
@@ -30,7 +30,7 @@ table
 |  9    | shall be made of non toxic substance          |
 |  10   | indicate internal issues such as current fluctuations also |
 
-#2.4 SUB SYSTEM IDENTIFIED
+# 2.4 SUB SYSTEM IDENTIFIED
 # ESTABLISHING MEANS MORPHOLOGICAL CHART 
 |SI NO | SUB FUNCTION | MEAN 1| MEAN 2 | MEAN 3| MEAN 4|
 |------|--------------|-------|--------|--------|-------|
