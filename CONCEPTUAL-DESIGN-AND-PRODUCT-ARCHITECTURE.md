@@ -97,9 +97,47 @@ table
 
 
 
+# SUB-FUNCTION INTERACTION DETAILS
+
+
+|SUBSYSTEM LIST    |
+---------------------
+|SI.NO.| SUBSYSTEM |
+|------|------------|
+| 1 |              |
+| 2 |              |
+| 3 |              |
+| 4 |              |
+||
+
+     
+| SUBSYSTEM 1|SUBSYSTEM 2 |SUBSYSTEM 3 |SUBSYSTEM 4 |
+|------------|------------|------------|------------|
+|SPATIAL     |            |            |            |
+|DATA        |            |            |            |
+|MATERIAL    |            |            |            |
 
 
 
+| SUBSYSTEM 2 |SUBSYSTEM 1 |SUBSYSTEM 3 |SUBSYSTEM 4|
+|------------|------------|------------|------------|
+|SPATIAL     |            |            |            |
+|DATA        |            |            |            |
+|MATERIAL    |            |            |            |
+                   
 
+| SUBSYSTEM 3|SUBSYSTEM 1 |SUBSYSTEM 2 |SUBSYSTEM 4 |
+|------------|------------|------------|------------|
+|SPATIAL     |            |            |            |
+|DATA        |            |            |            |
+|MATERIAL    |            |            |            |
+
+
+
+| SUBSYSTEM 4|SUBSYSTEM 1 |SUBSYSTEM 2 |SUBSYSTEM 3 |
+|------------|------------|------------|------------|
+|SPATIAL     |            |            |            |
+|DATA        |            |            |            |
+|MATERIAL    |            |            |            |
 
 
