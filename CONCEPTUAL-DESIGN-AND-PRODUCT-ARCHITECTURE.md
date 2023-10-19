@@ -32,7 +32,7 @@ table
 
 # 2.4 SUB SYSTEM IDENTIFIED
 # ESTABLISHING MEANS MORPHOLOGICAL CHART 
-|SI NO | SUB FUNCTION |Concept 1|Concept Concept 2 | Concept 3|Concept 4|
+|SI NO | SUB FUNCTION |Concept 1| Concept 2 | Concept 3|Concept 4|
 |------|--------------|-------|--------|--------|-------|
 |      ||             |         |        |         |         |
 |      |              |       |        |         |       |
