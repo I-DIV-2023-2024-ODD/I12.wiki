@@ -58,7 +58,7 @@ table
 |USE OF STANDARD PARTE|      |
 |COST |               |
 
-# 2.7PUGH CHART FOR 4 ALTERNATIVE DESIGNS SHOWN IN FIGURES
+# 2.7 PUGH CHART FOR 4 ALTERNATIVE DESIGNS SHOWN IN FIGURES
 
 |DESIGN OBJECTIVES| WEIGHT| DESIGN 1|DESIGN 2| DESIGN 3|DESIGN 4 |
 |-----------------|-------|---------|---------|---------|----------|
@@ -71,7 +71,7 @@ table
 |SCORE(-)|                   |            |             |         |           |
 |TOTAL|         |               |          |              |              | 
 
-# 2.8Justification for the scores given
+# 2.8 Justification for the scores given
 |Design no. |Objective        |Score Allocated|Justification for the score|
 |-----------|-----------------|---------------|---------------------------|
 |1          |Power consumption|               |                           |
@@ -97,7 +97,7 @@ table
 
 
 
-# 2.9SUB-FUNCTION INTERACTION DETAILS
+# 2.9 SUB-FUNCTION INTERACTION DETAILS
 
 
 |SUBSYSTEM LIST    |
