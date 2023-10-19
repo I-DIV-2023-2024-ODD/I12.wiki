@@ -48,4 +48,26 @@ table
 
 # 2.4 vegetable machine  diagram
    |![image](https://github.com/I-DIV-2023-2024-ODD/I12/assets/146080144/894adea3-aa6c-4032-9df4-4b6ba8d49490)|
-#
+  
+#                  PUGH CHART
+|OBJECTIVES|WEIGHTS|
+|----------|-------|
+|SAFTEY    |       |
+|EASE OF USE|       |
+|PORTABILITY|        |
+|USE OF STANDARD PARTE|      |
+|COST |               |
+
+# PUGH CHART FOR 4 ALTERNATIVE DESIGNS SHOWN IN FIGURES
+
+|DESIGN OBJECTIVES| WEIGHT| DESIGN 1|DESIGN 2| DESIGN 3|DESIGN 4 |
+|-----------------|-------|---------|---------|---------|----------|
+|SAFTEY |         |        |        |         |         |         |
+|EASE OF USE |    |        |       |             |         |          |
+|PORTABILITY |     |         |         |            |            |          |
+|USE OF STANDARD PARTE|          |           |             |         |         |      
+|COST|           |            |           |                |             |          |
+|SCORE(+)  |           |             |          |           |             | 
+|SCORE(-)|                   |            |             |         |           |
+|TOTAL|         |               |          |              |              | 
+
