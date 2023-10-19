@@ -71,3 +71,35 @@ table
 |SCORE(-)|                   |            |             |         |           |
 |TOTAL|         |               |          |              |              | 
 
+# Justification for the scores given
+|Design no. |Objective        |Score Allocated|Justification for the score|
+|-----------|-----------------|---------------|---------------------------|
+|1          |Power consumption|               |                           |
+|           |Ease of use      |               |                           |
+|           |portability      |               |                           |
+|           |Maintenance      |               |                           |
+|           |Cost             |               |                           |
+|2          |Power consumption|               |                           |
+|          |Ease of use      |               |                           |
+|           |portability      |               |                           |
+|           |Maintenance      |               |                           |
+|           |Cost             |               |                           |
+|3           |Power consumption|               |                           |
+|          |Ease of use      |               |                           |
+|           |portability      |               |                           |
+|           |Maintenance      |               |                           |
+|           |Cost             |               |                           |
+|4           |Power consumption|               |                           |
+|          |Ease of use      |               |                           |
+|           |portability      |               |                           |
+|           |Maintenance      |               |                           |
+|           |Cost             |               |                           |
+
+
+
+
+
+
+
+
+
