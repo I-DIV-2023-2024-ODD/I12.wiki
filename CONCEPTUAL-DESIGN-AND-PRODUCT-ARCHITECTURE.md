@@ -32,7 +32,7 @@ table
 
 # 2.4 SUB SYSTEM IDENTIFIED
 # ESTABLISHING MEANS MORPHOLOGICAL CHART 
-|SI NO | SUB FUNCTION | MEAN 1| MEAN 2 | MEAN 3| MEAN 4|
+|SI NO | SUB FUNCTION |Concept 1|Concept Concept 2 | Concept 3|Concept 4|
 |------|--------------|-------|--------|--------|-------|
 |      ||             |         |        |         |         |
 |      |              |       |        |         |       |
@@ -48,3 +48,4 @@ table
 
 # 2.4 vegetable machine  diagram
    |![image](https://github.com/I-DIV-2023-2024-ODD/I12/assets/146080144/894adea3-aa6c-4032-9df4-4b6ba8d49490)|
+#
