@@ -3,7 +3,7 @@
 ***
 
 ___
-|**Sn no** |**Name** | **Branch** | **Address**|**image**|
+|**Sn no** |**Name** | **Branch** | **Address**|
 |----------|---------|------------|------------|-------|
 |**1.** | Bhagyashree Rotti| Electrical and Electronics Engineering | Hirebagewadi |   |
 ||||||
