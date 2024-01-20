@@ -5,7 +5,7 @@
 ___
 |**Sn no** |**Name** | **Branch** | **Address**|
 |----------|---------|------------|------------|
-|**1.** | Bhagyashree Rotti| Electrical and Electronics Engineering | Hirebagewadi |   
+|**1.** | Saipanmulukpatel| Biomedical Engineering | Bijapur |   
 |**2.** |Shubham Shirgaonkar|Artificial Intelligence Engineering | Kolhapur|     
-|**3.** |Saipanmuluk patel |Biomedical Engineering | Bijapur| 
+|**3.** |Saipanmuluk patel |Electrical and Electronics Engineering  | Hirebagewadi| 
 |**4.**|Sindhu Halli| Artificial intelligence Engineering| mahalingpur|     
